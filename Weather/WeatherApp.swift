@@ -8,10 +8,10 @@
 import SwiftUI
 
 @main
-struct TestApp: App {
+struct WeatherApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainTabView()
         }
     }
 }

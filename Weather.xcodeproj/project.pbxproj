@@ -24,25 +24,25 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		EF8FC4DE302B03A5001A8E0D /* Test.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Test.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		EF8FC4EB302B03A6001A8E0D /* TestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TestTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		EF8FC4F5302B03A6001A8E0D /* TestUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TestUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EF8FC4DE302B03A5001A8E0D /* Weather.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Weather.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EF8FC4EB302B03A6001A8E0D /* WeatherWeathers.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeatherWeathers.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EF8FC4F5302B03A6001A8E0D /* WeatherUIWeathers.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeatherUIWeathers.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		EF8FC4E0302B03A5001A8E0D /* Test */ = {
+		EF8FC4E0302B03A5001A8E0D /* Weather */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Test;
+			path = Weather;
 			sourceTree = "<group>";
 		};
-		EF8FC4EE302B03A6001A8E0D /* TestTests */ = {
+		EF8FC4EE302B03A6001A8E0D /* WeatherTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = TestTests;
+			path = WeatherTests;
 			sourceTree = "<group>";
 		};
-		EF8FC4F8302B03A6001A8E0D /* TestUITests */ = {
+		EF8FC4F8302B03A6001A8E0D /* WeatherUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = TestUITests;
+			path = WeatherUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,9 +75,9 @@
 		EF8FC4D5302B03A5001A8E0D = {
 			isa = PBXGroup;
 			children = (
-				EF8FC4E0302B03A5001A8E0D /* Test */,
-				EF8FC4EE302B03A6001A8E0D /* TestTests */,
-				EF8FC4F8302B03A6001A8E0D /* TestUITests */,
+				EF8FC4E0302B03A5001A8E0D /* Weather */,
+				EF8FC4EE302B03A6001A8E0D /* WeatherTests */,
+				EF8FC4F8302B03A6001A8E0D /* WeatherUITests */,
 				EF8FC4DF302B03A5001A8E0D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -85,9 +85,9 @@
 		EF8FC4DF302B03A5001A8E0D /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				EF8FC4DE302B03A5001A8E0D /* Test.app */,
-				EF8FC4EB302B03A6001A8E0D /* TestTests.xctest */,
-				EF8FC4F5302B03A6001A8E0D /* TestUITests.xctest */,
+				EF8FC4DE302B03A5001A8E0D /* Weather.app */,
+				EF8FC4EB302B03A6001A8E0D /* WeatherWeathers.xctest */,
+				EF8FC4F5302B03A6001A8E0D /* WeatherUIWeathers.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,9 +95,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		EF8FC4DD302B03A5001A8E0D /* Test */ = {
+		EF8FC4DD302B03A5001A8E0D /* Weather */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = EF8FC4FF302B03A6001A8E0D /* Build configuration list for PBXNativeTarget "Test" */;
+			buildConfigurationList = EF8FC4FF302B03A6001A8E0D /* Build configuration list for PBXNativeTarget "Weather" */;
 			buildPhases = (
 				EF8FC4DA302B03A5001A8E0D /* Sources */,
 				EF8FC4DB302B03A5001A8E0D /* Frameworks */,
@@ -108,18 +108,18 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				EF8FC4E0302B03A5001A8E0D /* Test */,
+				EF8FC4E0302B03A5001A8E0D /* Weather */,
 			);
-			name = Test;
+			name = Weather;
 			packageProductDependencies = (
 			);
 			productName = Test;
-			productReference = EF8FC4DE302B03A5001A8E0D /* Test.app */;
+			productReference = EF8FC4DE302B03A5001A8E0D /* Weather.app */;
 			productType = "com.apple.product-type.application";
 		};
-		EF8FC4EA302B03A6001A8E0D /* TestTests */ = {
+		EF8FC4EA302B03A6001A8E0D /* WeatherWeathers */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = EF8FC502302B03A6001A8E0D /* Build configuration list for PBXNativeTarget "TestTests" */;
+			buildConfigurationList = EF8FC502302B03A6001A8E0D /* Build configuration list for PBXNativeTarget "WeatherWeathers" */;
 			buildPhases = (
 				EF8FC4E7302B03A6001A8E0D /* Sources */,
 				EF8FC4E8302B03A6001A8E0D /* Frameworks */,
@@ -131,18 +131,18 @@
 				EF8FC4ED302B03A6001A8E0D /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				EF8FC4EE302B03A6001A8E0D /* TestTests */,
+				EF8FC4EE302B03A6001A8E0D /* WeatherTests */,
 			);
-			name = TestTests;
+			name = WeatherWeathers;
 			packageProductDependencies = (
 			);
 			productName = TestTests;
-			productReference = EF8FC4EB302B03A6001A8E0D /* TestTests.xctest */;
+			productReference = EF8FC4EB302B03A6001A8E0D /* WeatherWeathers.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		EF8FC4F4302B03A6001A8E0D /* TestUITests */ = {
+		EF8FC4F4302B03A6001A8E0D /* WeatherUIWeathers */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = EF8FC505302B03A6001A8E0D /* Build configuration list for PBXNativeTarget "TestUITests" */;
+			buildConfigurationList = EF8FC505302B03A6001A8E0D /* Build configuration list for PBXNativeTarget "WeatherUIWeathers" */;
 			buildPhases = (
 				EF8FC4F1302B03A6001A8E0D /* Sources */,
 				EF8FC4F2302B03A6001A8E0D /* Frameworks */,
@@ -154,13 +154,13 @@
 				EF8FC4F7302B03A6001A8E0D /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				EF8FC4F8302B03A6001A8E0D /* TestUITests */,
+				EF8FC4F8302B03A6001A8E0D /* WeatherUITests */,
 			);
-			name = TestUITests;
+			name = WeatherUIWeathers;
 			packageProductDependencies = (
 			);
 			productName = TestUITests;
-			productReference = EF8FC4F5302B03A6001A8E0D /* TestUITests.xctest */;
+			productReference = EF8FC4F5302B03A6001A8E0D /* WeatherUIWeathers.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -186,7 +186,7 @@
 					};
 				};
 			};
-			buildConfigurationList = EF8FC4D9302B03A5001A8E0D /* Build configuration list for PBXProject "Test" */;
+			buildConfigurationList = EF8FC4D9302B03A5001A8E0D /* Build configuration list for PBXProject "Weather" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -200,9 +200,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				EF8FC4DD302B03A5001A8E0D /* Test */,
-				EF8FC4EA302B03A6001A8E0D /* TestTests */,
-				EF8FC4F4302B03A6001A8E0D /* TestUITests */,
+				EF8FC4DD302B03A5001A8E0D /* Weather */,
+				EF8FC4EA302B03A6001A8E0D /* WeatherWeathers */,
+				EF8FC4F4302B03A6001A8E0D /* WeatherUIWeathers */,
 			);
 		};
 /* End PBXProject section */
@@ -258,12 +258,12 @@
 /* Begin PBXTargetDependency section */
 		EF8FC4ED302B03A6001A8E0D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = EF8FC4DD302B03A5001A8E0D /* Test */;
+			target = EF8FC4DD302B03A5001A8E0D /* Weather */;
 			targetProxy = EF8FC4EC302B03A6001A8E0D /* PBXContainerItemProxy */;
 		};
 		EF8FC4F7302B03A6001A8E0D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = EF8FC4DD302B03A5001A8E0D /* Test */;
+			target = EF8FC4DD302B03A5001A8E0D /* Weather */;
 			targetProxy = EF8FC4F6302B03A6001A8E0D /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -395,8 +395,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 39H6KCK5TG;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Weather;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -426,8 +428,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 39H6KCK5TG;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Weather;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -467,7 +471,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Test.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Test";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Weather.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Weather";
 			};
 			name = Debug;
 		};
@@ -488,7 +492,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Test.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Test";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Weather.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Weather";
 			};
 			name = Release;
 		};
@@ -533,7 +537,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		EF8FC4D9302B03A5001A8E0D /* Build configuration list for PBXProject "Test" */ = {
+		EF8FC4D9302B03A5001A8E0D /* Build configuration list for PBXProject "Weather" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				EF8FC4FD302B03A6001A8E0D /* Debug */,
@@ -542,7 +546,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		EF8FC4FF302B03A6001A8E0D /* Build configuration list for PBXNativeTarget "Test" */ = {
+		EF8FC4FF302B03A6001A8E0D /* Build configuration list for PBXNativeTarget "Weather" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				EF8FC500302B03A6001A8E0D /* Debug */,
@@ -551,7 +555,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		EF8FC502302B03A6001A8E0D /* Build configuration list for PBXNativeTarget "TestTests" */ = {
+		EF8FC502302B03A6001A8E0D /* Build configuration list for PBXNativeTarget "WeatherWeathers" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				EF8FC503302B03A6001A8E0D /* Debug */,
@@ -560,7 +564,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		EF8FC505302B03A6001A8E0D /* Build configuration list for PBXNativeTarget "TestUITests" */ = {
+		EF8FC505302B03A6001A8E0D /* Build configuration list for PBXNativeTarget "WeatherUIWeathers" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				EF8FC506302B03A6001A8E0D /* Debug */,
